@@ -1,0 +1,64 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez",
+      "telefono": "50212345678",
+      "saldo": 150,
+      "fecha_factura": "2026-05-21",
+      "activo": true,
+      "origen": "manual"
+    },
+    {
+      "id": 2,
+      "nombre": "María López",
+      "telefono": "50287654321",
+      "saldo": 75,
+      "fecha_factura": "2026-05-22",
+      "activo": true,
+      "origen": "manual"
+    },
+    {
+      "id": 3,
+      "nombre": "Carlos Méndez",
+      "telefono": "50255551234",
+      "saldo": 0,
+      "fecha_factura": "2026-05-20",
+      "activo": true,
+      "origen": "crm"
+    },
+    {
+      "id": 4,
+      "activo": false,
+      "origen": "manual",
+      "nombre": "Gamaliel Aguilar",
+      "telefono": "56102873",
+      "saldo": 50,
+      "fecha_factura": "2026-05-22"
+    }
+  ],
+  "config": {
+    "mensaje_plantilla": "Hola {nombre}, te recordamos que tienes un saldo pendiente de Q{saldo} con vencimiento el {fecha}. Para más info responde AYUDA. Para no recibir más mensajes responde STOP.",
+    "horarios": [
+      "04:44",
+      "09:00",
+      "14:00"
+    ],
+    "whatsapp_token": "",
+    "whatsapp_phone_id": "",
+    "modo_demo": true
+  },
+  "logs": [
+    {
+      "id": 1779410840899,
+      "timestamp": "2026-05-22T00:47:20.899Z",
+      "cliente_id": 3,
+      "cliente_nombre": "Carlos Méndez",
+      "telefono": "50255551234",
+      "mensaje": "Hola Carlos Méndez, te recordamos que tienes un saldo pendiente de Q0 con vencimiento el 2026-05-20. Para más info responde AYUDA. Para no recibir más mensajes responde STOP.",
+      "estado": "enviado",
+      "error": null,
+      "demo": true
+    }
+  ]
+}
